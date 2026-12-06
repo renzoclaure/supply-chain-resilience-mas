@@ -1,0 +1,27 @@
+# Exact versions used for the verified thesis prototype (2026-09-14).
+
+# Physical simulation and reporting
+simpy==4.1.1
+pandas==2.3.3
+matplotlib==3.10.8
+openpyxl==3.1.5
+
+# Cognitive layer and structured decisions
+langchain-core==1.4.8
+langgraph==1.1.9
+langchain-openai==1.2.2
+openai==2.38.0
+pydantic==2.13.3
+
+# Local retrieval-augmented generation
+langchain-chroma==1.1.0
+langchain-huggingface==1.2.2
+chromadb==1.5.9
+sentence-transformers==5.6.0
+
+# Configuration and network-free test transport
+python-dotenv==1.2.2
+httpx==0.28.1
+
+# Optional Streamlit demonstration (does not change the simulation)
+streamlit==1.64.0

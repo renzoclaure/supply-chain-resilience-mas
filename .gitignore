@@ -1,0 +1,29 @@
+# Credentials and local environments
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/.tmp_*/
+
+# Generated simulation and experiment outputs
+outputs/
+chroma_db/
+
+# Local tools and temporary artifacts
+.vscode/
+dist/
+.chart-data-*/
+tmp/
+archive/
+releases/
+*.log
+*.zip
+
+# Operating-system state
+.DS_Store
+Thumbs.db

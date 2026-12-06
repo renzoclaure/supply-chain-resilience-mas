@@ -1,0 +1,470 @@
+[
+  {
+    "run_directory": "run_002_mas_seed_100_rep_1\\mas_run_20260915_053922_484205",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_003_mas_seed_101_rep_1\\mas_run_20260915_054209_593473",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_006_mas_seed_102_rep_1\\mas_run_20260915_054410_956367",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 4,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_006_mas_seed_102_rep_1\\mas_run_20260915_054410_956367",
+    "run_status": "complete",
+    "decision_id": "decision_0002",
+    "day": 16.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_006_mas_seed_102_rep_1\\mas_run_20260915_054410_956367",
+    "run_status": "complete",
+    "decision_id": "decision_0003",
+    "day": 17.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_006_mas_seed_102_rep_1\\mas_run_20260915_054410_956367",
+    "run_status": "complete",
+    "decision_id": "decision_0004",
+    "day": 18.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_006_mas_seed_102_rep_1\\mas_run_20260915_054410_956367",
+    "run_status": "complete",
+    "decision_id": "decision_0005",
+    "day": 23.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_006_mas_seed_102_rep_1\\mas_run_20260915_054410_956367",
+    "run_status": "complete",
+    "decision_id": "decision_0006",
+    "day": 24.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_007_mas_seed_103_rep_1\\mas_run_20260915_055110_354430",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_010_mas_seed_104_rep_1\\mas_run_20260915_055301_344183",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_011_mas_seed_105_rep_1\\mas_run_20260915_055449_230065",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_011_mas_seed_105_rep_1\\mas_run_20260915_055449_230065",
+    "run_status": "complete",
+    "decision_id": "decision_0002",
+    "day": 30.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_011_mas_seed_105_rep_1\\mas_run_20260915_055449_230065",
+    "run_status": "complete",
+    "decision_id": "decision_0003",
+    "day": 31.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_014_mas_seed_106_rep_1\\mas_run_20260915_055902_556245",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "rejected",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_014_mas_seed_106_rep_1\\mas_run_20260915_055902_556245",
+    "run_status": "complete",
+    "decision_id": "decision_0002",
+    "day": 31.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_014_mas_seed_106_rep_1\\mas_run_20260915_055902_556245",
+    "run_status": "complete",
+    "decision_id": "decision_0003",
+    "day": 32.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_015_mas_seed_107_rep_1\\mas_run_20260915_060350_201919",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_018_mas_seed_108_rep_1\\mas_run_20260915_060550_127427",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_018_mas_seed_108_rep_1\\mas_run_20260915_060550_127427",
+    "run_status": "complete",
+    "decision_id": "decision_0002",
+    "day": 24.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_019_mas_seed_109_rep_1\\mas_run_20260915_060854_571107",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_019_mas_seed_109_rep_1\\mas_run_20260915_060854_571107",
+    "run_status": "complete",
+    "decision_id": "decision_0002",
+    "day": 31.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_019_mas_seed_109_rep_1\\mas_run_20260915_060854_571107",
+    "run_status": "complete",
+    "decision_id": "decision_0003",
+    "day": 33.0,
+    "execution_status": "rejected",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_019_mas_seed_109_rep_1\\mas_run_20260915_060854_571107",
+    "run_status": "complete",
+    "decision_id": "decision_0004",
+    "day": 34.0,
+    "execution_status": "rejected",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_019_mas_seed_109_rep_1\\mas_run_20260915_060854_571107",
+    "run_status": "complete",
+    "decision_id": "decision_0005",
+    "day": 35.0,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_021_mas_seed_100_rep_2\\mas_run_20260915_061539_735993",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  },
+  {
+    "run_directory": "run_022_mas_seed_100_rep_3\\mas_run_20260915_061713_122767",
+    "run_status": "complete",
+    "decision_id": "decision_0001",
+    "day": 16,
+    "execution_status": "executed",
+    "reviewer": null,
+    "scores": {
+      "physical_facts": null,
+      "quantitative_reasoning": null,
+      "policy_grounding": null,
+      "action_effect_alignment": null,
+      "uncertainty": null,
+      "arbitration": null
+    },
+    "critical_flags_and_evidence": [],
+    "review_status": "not_reviewed"
+  }
+]

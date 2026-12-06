@@ -1,0 +1,76 @@
+{
+  "schema_version": "run-summary-v1",
+  "seed": 103,
+  "requested_horizon_days": 50,
+  "simulated_until_day": 50.0,
+  "status": "complete",
+  "started_at_utc": "2026-09-15T05:51:10.380393+00:00",
+  "finished_at_utc": "2026-09-15T05:52:47.667239+00:00",
+  "wall_time_seconds": 97.286421,
+  "error": null,
+  "metrics": {
+    "service": {
+      "demand_units": 379,
+      "fulfilled_units": 379,
+      "lost_units": 0,
+      "fill_rate_pct": 100.0
+    },
+    "factory": {
+      "observed_days": 50.0,
+      "production_days": 23.5,
+      "starvation_days": 16.5,
+      "breakdown_days": 10.0,
+      "blocked_days": 0.0,
+      "utilization_pct": 47.0
+    }
+  },
+  "cognitive_configuration": {
+    "provider": "openai",
+    "risk_model": {
+      "requested_model": "gpt-5-mini",
+      "temperature": null,
+      "reasoning_effort": "low",
+      "sdk_max_retries": 2
+    },
+    "discussion_model": {
+      "requested_model": "gpt-5-mini",
+      "temperature": null,
+      "reasoning_effort": "low",
+      "sdk_max_retries": 2
+    },
+    "protocol": "one_proposal_one_review_one_reply_then_arbitration",
+    "logical_model_calls_per_successful_cycle": 5,
+    "configured_pause_seconds_per_successful_cycle": 9,
+    "structured_output": {
+      "method": "json_schema",
+      "strict": true
+    },
+    "policy_collection": "contingency_v1_cc1c5d4e4e1a9d0ffbd5d050",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "retrieval_k": 2
+  },
+  "dependency_versions": {
+    "simpy": "4.1.1",
+    "langgraph": "1.1.9",
+    "langchain-openai": "1.2.2",
+    "openai": "2.38.0",
+    "pydantic": "2.13.3",
+    "langchain-core": "1.4.8",
+    "langchain-chroma": "1.1.0",
+    "chromadb": "1.5.9",
+    "langchain-huggingface": "1.2.2"
+  },
+  "cognitive_cycles": [
+    {
+      "cycle_index": 1,
+      "observation_day": 16,
+      "decision_id": "decision_0001",
+      "status": "complete",
+      "wall_time_seconds": 59.73891,
+      "error": null
+    }
+  ],
+  "timing_scope": "Run wall time includes initialization, simulation, cognitive calls and exports; cycle wall time includes retrieval, provider retries and deliberate pauses. Neither is simulated time or pure model-inference latency.",
+  "stage": "complete",
+  "treatment": "mas"
+}

@@ -1,0 +1,2948 @@
+[
+  {
+    "Time": 0,
+    "Event": "Factory Created",
+    "Quantity": 0,
+    "RM_Stock": 80,
+    "Factory_Stock": 40,
+    "DC_Stock": 60,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 0,
+    "Event": "IN TRANSIT: Truck departs (40u)",
+    "Quantity": 40,
+    "RM_Stock": 80,
+    "Factory_Stock": 0,
+    "DC_Stock": 60,
+    "Shipment_Details": {
+      "shipment_id": 1,
+      "mode": "normal",
+      "requested_units": 40,
+      "dispatched_units": 40,
+      "expedited": false,
+      "limiting_constraints": [],
+      "status": "accepted",
+      "in_transit_units": 40
+    }
+  },
+  {
+    "Time": 0,
+    "Event": "Batch Acquired",
+    "Quantity": 80,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 60,
+    "Factory_State": "STARVED",
+    "WIP_Units": 80,
+    "Remaining_Processing_Days": 4.0
+  },
+  {
+    "Time": 0,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 60,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 80,
+    "Remaining_Processing_Days": 4.0
+  },
+  {
+    "Time": 0,
+    "Event": "Start Production",
+    "Quantity": 80,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 60,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 80,
+    "Remaining_Processing_Days": 4.0
+  },
+  {
+    "Time": 1.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 40,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 100,
+    "Shipment_Details": {
+      "shipment_id": 1,
+      "mode": "normal",
+      "requested_units": 40,
+      "dispatched_units": 40,
+      "expedited": false,
+      "limiting_constraints": [],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 1.858175655905346,
+    "Event": "Customer Demand",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 100
+  },
+  {
+    "Time": 1.858175655905346,
+    "Event": "Successful Sale",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 79
+  },
+  {
+    "Time": 2.4491596406583227,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 79
+  },
+  {
+    "Time": 4.0,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 80,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 4.0,
+    "Event": "End Production",
+    "Quantity": 80,
+    "RM_Stock": 15,
+    "Factory_Stock": 80,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 4.0,
+    "Event": "Batch Acquired",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 80,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 15,
+    "Remaining_Processing_Days": 0.75
+  },
+  {
+    "Time": 4.0,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 80,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 15,
+    "Remaining_Processing_Days": 0.75
+  },
+  {
+    "Time": 4.0,
+    "Event": "Start Production",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 80,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 15,
+    "Remaining_Processing_Days": 0.75
+  },
+  {
+    "Time": 4.75,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 80,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 15,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 4.75,
+    "Event": "End Production",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 95,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 4.75,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 95,
+    "DC_Stock": 79,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 5.191432551762286,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 14,
+    "Factory_Stock": 95,
+    "DC_Stock": 79
+  },
+  {
+    "Time": 5.191432551762286,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 95,
+    "DC_Stock": 79,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 5.191432551762286,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 95,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 5.191432551762286,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 95,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 5.241432551762286,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 95,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 5.241432551762286,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 96,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 5.241432551762286,
+    "Event": "Batch Acquired",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 96,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 5.241432551762286,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 96,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 5.241432551762286,
+    "Event": "Start Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 96,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 5.941432551762286,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 96,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 5.941432551762286,
+    "Event": "End Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 110,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 5.941432551762286,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 110,
+    "DC_Stock": 79,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 6.338257411643203,
+    "Event": "Delivery Supplier Beta",
+    "Quantity": 30,
+    "RM_Stock": 29,
+    "Factory_Stock": 110,
+    "DC_Stock": 79
+  },
+  {
+    "Time": 6.338257411643203,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 110,
+    "DC_Stock": 79,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 6.338257411643203,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 29,
+    "Factory_Stock": 110,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 6.338257411643203,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 110,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 6.3882574116432025,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 29,
+    "Factory_Stock": 110,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 6.3882574116432025,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 111,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 6.3882574116432025,
+    "Event": "Batch Acquired",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 111,
+    "DC_Stock": 79,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 6.3882574116432025,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 111,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 6.3882574116432025,
+    "Event": "Start Production",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 111,
+    "DC_Stock": 79,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 6.812635321988503,
+    "Event": "Customer Demand",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 111,
+    "DC_Stock": 79
+  },
+  {
+    "Time": 6.812635321988503,
+    "Event": "Successful Sale",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 111,
+    "DC_Stock": 58
+  },
+  {
+    "Time": 7.0,
+    "Event": "IN TRANSIT: Truck departs (42u)",
+    "Quantity": 42,
+    "RM_Stock": 0,
+    "Factory_Stock": 69,
+    "DC_Stock": 58,
+    "Shipment_Details": {
+      "shipment_id": 2,
+      "mode": "normal",
+      "requested_units": 42,
+      "dispatched_units": 42,
+      "expedited": false,
+      "limiting_constraints": [],
+      "status": "accepted",
+      "in_transit_units": 42
+    }
+  },
+  {
+    "Time": 7.838257411643203,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 69,
+    "DC_Stock": 58,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 7.838257411643203,
+    "Event": "End Production",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 98,
+    "DC_Stock": 58,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 7.838257411643203,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 98,
+    "DC_Stock": 58,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 8.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 42,
+    "RM_Stock": 0,
+    "Factory_Stock": 98,
+    "DC_Stock": 100,
+    "Shipment_Details": {
+      "shipment_id": 2,
+      "mode": "normal",
+      "requested_units": 42,
+      "dispatched_units": 42,
+      "expedited": false,
+      "limiting_constraints": [],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 8.92006586389878,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 14,
+    "Factory_Stock": 98,
+    "DC_Stock": 100
+  },
+  {
+    "Time": 8.92006586389878,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 98,
+    "DC_Stock": 100,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 8.92006586389878,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 98,
+    "DC_Stock": 100,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 8.92006586389878,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 98,
+    "DC_Stock": 100,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 8.97006586389878,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 98,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 8.97006586389878,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 99,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 8.97006586389878,
+    "Event": "Batch Acquired",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 99,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 8.97006586389878,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 99,
+    "DC_Stock": 100,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 8.97006586389878,
+    "Event": "Start Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 99,
+    "DC_Stock": 100,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 9.67006586389878,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 99,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 9.67006586389878,
+    "Event": "End Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 113,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 9.67006586389878,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 113,
+    "DC_Stock": 100,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 11.67208936447987,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 14,
+    "Factory_Stock": 113,
+    "DC_Stock": 100
+  },
+  {
+    "Time": 11.67208936447987,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 113,
+    "DC_Stock": 100,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 11.67208936447987,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 113,
+    "DC_Stock": 100,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 11.67208936447987,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 113,
+    "DC_Stock": 100,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 11.72208936447987,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 113,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 11.72208936447987,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 114,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 11.72208936447987,
+    "Event": "Batch Acquired",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 114,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 11.72208936447987,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 114,
+    "DC_Stock": 100,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 11.72208936447987,
+    "Event": "Start Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 114,
+    "DC_Stock": 100,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 12.42208936447987,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 114,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 12.42208936447987,
+    "Event": "End Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 128,
+    "DC_Stock": 100,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 12.42208936447987,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 128,
+    "DC_Stock": 100,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 13.104025565660832,
+    "Event": "Customer Demand",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 128,
+    "DC_Stock": 100
+  },
+  {
+    "Time": 13.104025565660832,
+    "Event": "Successful Sale",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 128,
+    "DC_Stock": 79
+  },
+  {
+    "Time": 14.186701249831994,
+    "Event": "Customer Demand",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 128,
+    "DC_Stock": 79
+  },
+  {
+    "Time": 14.186701249831994,
+    "Event": "Successful Sale",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 128,
+    "DC_Stock": 58
+  },
+  {
+    "Time": 14.5,
+    "Event": "IN TRANSIT: Truck departs (42u)",
+    "Quantity": 42,
+    "RM_Stock": 0,
+    "Factory_Stock": 86,
+    "DC_Stock": 58,
+    "Shipment_Details": {
+      "shipment_id": 3,
+      "mode": "normal",
+      "requested_units": 42,
+      "dispatched_units": 42,
+      "expedited": false,
+      "limiting_constraints": [],
+      "status": "accepted",
+      "in_transit_units": 42
+    }
+  },
+  {
+    "Time": 14.518876258473764,
+    "Event": "Customer Demand",
+    "Quantity": 22,
+    "RM_Stock": 0,
+    "Factory_Stock": 86,
+    "DC_Stock": 58
+  },
+  {
+    "Time": 14.518876258473764,
+    "Event": "Successful Sale",
+    "Quantity": 22,
+    "RM_Stock": 0,
+    "Factory_Stock": 86,
+    "DC_Stock": 36
+  },
+  {
+    "Time": 14.688210803392153,
+    "Event": "Delivery Supplier Beta",
+    "Quantity": 30,
+    "RM_Stock": 29,
+    "Factory_Stock": 86,
+    "DC_Stock": 36
+  },
+  {
+    "Time": 14.688210803392153,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 86,
+    "DC_Stock": 36,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 14.688210803392153,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 29,
+    "Factory_Stock": 86,
+    "DC_Stock": 36,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 14.688210803392153,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 86,
+    "DC_Stock": 36,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 14.738210803392153,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 29,
+    "Factory_Stock": 86,
+    "DC_Stock": 36,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 14.738210803392153,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 87,
+    "DC_Stock": 36,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 14.738210803392153,
+    "Event": "Batch Acquired",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 87,
+    "DC_Stock": 36,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 14.738210803392153,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 87,
+    "DC_Stock": 36,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 14.738210803392153,
+    "Event": "Start Production",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 87,
+    "DC_Stock": 36,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 15,
+    "Event": "Factory State: DOWN",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 87,
+    "DC_Stock": 36,
+    "Factory_State": "DOWN",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.1882108033921535
+  },
+  {
+    "Time": 15,
+    "Event": "DISRUPTION: Factory Failure",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 87,
+    "DC_Stock": 36,
+    "Factory_State": "DOWN",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.1882108033921535
+  },
+  {
+    "Time": 15,
+    "Event": "Factory Process Paused",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 87,
+    "DC_Stock": 36,
+    "Factory_State": "DOWN",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.1882108033921535
+  },
+  {
+    "Time": 15.5,
+    "Event": "DC: Truck arrives",
+    "Quantity": 42,
+    "RM_Stock": 0,
+    "Factory_Stock": 87,
+    "DC_Stock": 78,
+    "Shipment_Details": {
+      "shipment_id": 3,
+      "mode": "normal",
+      "requested_units": 42,
+      "dispatched_units": 42,
+      "expedited": false,
+      "limiting_constraints": [],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 16.039401874575816,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 15,
+    "Factory_Stock": 87,
+    "DC_Stock": 78
+  },
+  {
+    "Time": 18.332692105124675,
+    "Event": "Customer Demand",
+    "Quantity": 16,
+    "RM_Stock": 15,
+    "Factory_Stock": 87,
+    "DC_Stock": 78
+  },
+  {
+    "Time": 18.332692105124675,
+    "Event": "Successful Sale",
+    "Quantity": 16,
+    "RM_Stock": 15,
+    "Factory_Stock": 87,
+    "DC_Stock": 62
+  },
+  {
+    "Time": 18.599057994877533,
+    "Event": "Customer Demand",
+    "Quantity": 21,
+    "RM_Stock": 15,
+    "Factory_Stock": 87,
+    "DC_Stock": 62
+  },
+  {
+    "Time": 18.599057994877533,
+    "Event": "Successful Sale",
+    "Quantity": 21,
+    "RM_Stock": 15,
+    "Factory_Stock": 87,
+    "DC_Stock": 41
+  },
+  {
+    "Time": 19.0,
+    "Event": "IN TRANSIT: Truck departs (59u)",
+    "Quantity": 59,
+    "RM_Stock": 15,
+    "Factory_Stock": 28,
+    "DC_Stock": 41,
+    "Shipment_Details": {
+      "shipment_id": 4,
+      "mode": "normal",
+      "requested_units": 59,
+      "dispatched_units": 59,
+      "expedited": false,
+      "limiting_constraints": [],
+      "status": "accepted",
+      "in_transit_units": 59
+    }
+  },
+  {
+    "Time": 19.74526614025097,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 30,
+    "Factory_Stock": 28,
+    "DC_Stock": 41
+  },
+  {
+    "Time": 19.83139015150698,
+    "Event": "Customer Demand",
+    "Quantity": 17,
+    "RM_Stock": 30,
+    "Factory_Stock": 28,
+    "DC_Stock": 41
+  },
+  {
+    "Time": 19.83139015150698,
+    "Event": "Successful Sale",
+    "Quantity": 17,
+    "RM_Stock": 30,
+    "Factory_Stock": 28,
+    "DC_Stock": 24
+  },
+  {
+    "Time": 20.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 59,
+    "RM_Stock": 30,
+    "Factory_Stock": 28,
+    "DC_Stock": 83,
+    "Shipment_Details": {
+      "shipment_id": 4,
+      "mode": "normal",
+      "requested_units": 59,
+      "dispatched_units": 59,
+      "expedited": false,
+      "limiting_constraints": [],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 21.056443069731817,
+    "Event": "Delivery Supplier Beta",
+    "Quantity": 30,
+    "RM_Stock": 60,
+    "Factory_Stock": 28,
+    "DC_Stock": 83
+  },
+  {
+    "Time": 23.385083453991292,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 83
+  },
+  {
+    "Time": 24.555150135631195,
+    "Event": "Customer Demand",
+    "Quantity": 21,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 83
+  },
+  {
+    "Time": 24.555150135631195,
+    "Event": "Successful Sale",
+    "Quantity": 21,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 62
+  },
+  {
+    "Time": 25,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 62,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.1882108033921535
+  },
+  {
+    "Time": 25,
+    "Event": "RECOVERY: Factory Operational",
+    "Quantity": 0,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 62,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.1882108033921535
+  },
+  {
+    "Time": 25,
+    "Event": "Resume Production",
+    "Quantity": 29,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 62,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.1882108033921535
+  },
+  {
+    "Time": 25.091646673059767,
+    "Event": "Customer Demand",
+    "Quantity": 18,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 62
+  },
+  {
+    "Time": 25.091646673059767,
+    "Event": "Successful Sale",
+    "Quantity": 18,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 44
+  },
+  {
+    "Time": 25.31394953922189,
+    "Event": "Customer Demand",
+    "Quantity": 17,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 44
+  },
+  {
+    "Time": 25.31394953922189,
+    "Event": "Successful Sale",
+    "Quantity": 17,
+    "RM_Stock": 75,
+    "Factory_Stock": 28,
+    "DC_Stock": 27
+  },
+  {
+    "Time": 25.5,
+    "Event": "IN TRANSIT: Truck departs (28u)",
+    "Quantity": 28,
+    "RM_Stock": 75,
+    "Factory_Stock": 0,
+    "DC_Stock": 27,
+    "Shipment_Details": {
+      "shipment_id": 5,
+      "mode": "normal",
+      "requested_units": 73,
+      "dispatched_units": 28,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 28
+    }
+  },
+  {
+    "Time": 26.188210803392153,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 75,
+    "Factory_Stock": 0,
+    "DC_Stock": 27,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 26.188210803392153,
+    "Event": "End Production",
+    "Quantity": 29,
+    "RM_Stock": 75,
+    "Factory_Stock": 29,
+    "DC_Stock": 27,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 26.188210803392153,
+    "Event": "Batch Acquired",
+    "Quantity": 75,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 27,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 75,
+    "Remaining_Processing_Days": 3.75
+  },
+  {
+    "Time": 26.188210803392153,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 27,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 75,
+    "Remaining_Processing_Days": 3.75
+  },
+  {
+    "Time": 26.188210803392153,
+    "Event": "Start Production",
+    "Quantity": 75,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 27,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 75,
+    "Remaining_Processing_Days": 3.75
+  },
+  {
+    "Time": 26.364558414321436,
+    "Event": "Customer Demand",
+    "Quantity": 19,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 27
+  },
+  {
+    "Time": 26.364558414321436,
+    "Event": "Successful Sale",
+    "Quantity": 19,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 8
+  },
+  {
+    "Time": 26.5,
+    "Event": "DC: Truck arrives",
+    "Quantity": 28,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 36,
+    "Shipment_Details": {
+      "shipment_id": 5,
+      "mode": "normal",
+      "requested_units": 73,
+      "dispatched_units": 28,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 27.0,
+    "Event": "IN TRANSIT: Truck departs (29u)",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 36,
+    "Shipment_Details": {
+      "shipment_id": 6,
+      "mode": "normal",
+      "requested_units": 64,
+      "dispatched_units": 29,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 29
+    }
+  },
+  {
+    "Time": 27.40948606019694,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 36
+  },
+  {
+    "Time": 27.458600769553097,
+    "Event": "Customer Demand",
+    "Quantity": 21,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 36
+  },
+  {
+    "Time": 27.458600769553097,
+    "Event": "Successful Sale",
+    "Quantity": 21,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 15
+  },
+  {
+    "Time": 28.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 29,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 44,
+    "Shipment_Details": {
+      "shipment_id": 6,
+      "mode": "normal",
+      "requested_units": 64,
+      "dispatched_units": 29,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 29.32122769136328,
+    "Event": "Customer Demand",
+    "Quantity": 15,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 44
+  },
+  {
+    "Time": 29.32122769136328,
+    "Event": "Successful Sale",
+    "Quantity": 15,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 29
+  },
+  {
+    "Time": 29.530409098325748,
+    "Event": "Delivery Supplier Beta",
+    "Quantity": 30,
+    "RM_Stock": 45,
+    "Factory_Stock": 0,
+    "DC_Stock": 29
+  },
+  {
+    "Time": 29.802793984146653,
+    "Event": "Customer Demand",
+    "Quantity": 20,
+    "RM_Stock": 45,
+    "Factory_Stock": 0,
+    "DC_Stock": 29
+  },
+  {
+    "Time": 29.802793984146653,
+    "Event": "Successful Sale",
+    "Quantity": 20,
+    "RM_Stock": 45,
+    "Factory_Stock": 0,
+    "DC_Stock": 9
+  },
+  {
+    "Time": 29.938210803392153,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 45,
+    "Factory_Stock": 0,
+    "DC_Stock": 9,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 75,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 29.938210803392153,
+    "Event": "End Production",
+    "Quantity": 75,
+    "RM_Stock": 45,
+    "Factory_Stock": 75,
+    "DC_Stock": 9,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 29.938210803392153,
+    "Event": "Batch Acquired",
+    "Quantity": 45,
+    "RM_Stock": 0,
+    "Factory_Stock": 75,
+    "DC_Stock": 9,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 45,
+    "Remaining_Processing_Days": 2.25
+  },
+  {
+    "Time": 29.938210803392153,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 75,
+    "DC_Stock": 9,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 45,
+    "Remaining_Processing_Days": 2.25
+  },
+  {
+    "Time": 29.938210803392153,
+    "Event": "Start Production",
+    "Quantity": 45,
+    "RM_Stock": 0,
+    "Factory_Stock": 75,
+    "DC_Stock": 9,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 45,
+    "Remaining_Processing_Days": 2.25
+  },
+  {
+    "Time": 30.0,
+    "Event": "IN TRANSIT: Truck departs (60u)",
+    "Quantity": 60,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 9,
+    "Shipment_Details": {
+      "shipment_id": 7,
+      "mode": "normal",
+      "requested_units": 91,
+      "dispatched_units": 60,
+      "expedited": false,
+      "limiting_constraints": [
+        "truck_capacity"
+      ],
+      "status": "reduced",
+      "in_transit_units": 60
+    }
+  },
+  {
+    "Time": 30.34634663634516,
+    "Event": "Customer Demand",
+    "Quantity": 17,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 9
+  },
+  {
+    "Time": 30.34634663634516,
+    "Event": "Successful Sale",
+    "Quantity": 9,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 0
+  },
+  {
+    "Time": 30.34634663634516,
+    "Event": "STOCKOUT",
+    "Quantity": 8,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 0
+  },
+  {
+    "Time": 30.503236604391194,
+    "Event": "Customer Demand",
+    "Quantity": 18,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 0
+  },
+  {
+    "Time": 30.503236604391194,
+    "Event": "STOCKOUT",
+    "Quantity": 18,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 0
+  },
+  {
+    "Time": 30.55153783281689,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 15,
+    "Factory_Stock": 15,
+    "DC_Stock": 0
+  },
+  {
+    "Time": 31.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 60,
+    "RM_Stock": 15,
+    "Factory_Stock": 15,
+    "DC_Stock": 60,
+    "Shipment_Details": {
+      "shipment_id": 7,
+      "mode": "normal",
+      "requested_units": 91,
+      "dispatched_units": 60,
+      "expedited": false,
+      "limiting_constraints": [
+        "truck_capacity"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 31.19345148160709,
+    "Event": "Customer Demand",
+    "Quantity": 20,
+    "RM_Stock": 15,
+    "Factory_Stock": 15,
+    "DC_Stock": 60
+  },
+  {
+    "Time": 31.19345148160709,
+    "Event": "Successful Sale",
+    "Quantity": 20,
+    "RM_Stock": 15,
+    "Factory_Stock": 15,
+    "DC_Stock": 40
+  },
+  {
+    "Time": 31.25828476595958,
+    "Event": "Customer Demand",
+    "Quantity": 14,
+    "RM_Stock": 15,
+    "Factory_Stock": 15,
+    "DC_Stock": 40
+  },
+  {
+    "Time": 31.25828476595958,
+    "Event": "Successful Sale",
+    "Quantity": 14,
+    "RM_Stock": 15,
+    "Factory_Stock": 15,
+    "DC_Stock": 26
+  },
+  {
+    "Time": 31.5,
+    "Event": "IN TRANSIT: Truck departs (15u)",
+    "Quantity": 15,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 26,
+    "Shipment_Details": {
+      "shipment_id": 8,
+      "mode": "normal",
+      "requested_units": 74,
+      "dispatched_units": 15,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 15
+    }
+  },
+  {
+    "Time": 31.792888804850953,
+    "Event": "Customer Demand",
+    "Quantity": 14,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 26
+  },
+  {
+    "Time": 31.792888804850953,
+    "Event": "Successful Sale",
+    "Quantity": 14,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 12
+  },
+  {
+    "Time": 32.18821080339215,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 15,
+    "Factory_Stock": 0,
+    "DC_Stock": 12,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 45,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 32.18821080339215,
+    "Event": "End Production",
+    "Quantity": 45,
+    "RM_Stock": 15,
+    "Factory_Stock": 45,
+    "DC_Stock": 12,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 32.18821080339215,
+    "Event": "Batch Acquired",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 45,
+    "DC_Stock": 12,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 15,
+    "Remaining_Processing_Days": 0.75
+  },
+  {
+    "Time": 32.18821080339215,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 45,
+    "DC_Stock": 12,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 15,
+    "Remaining_Processing_Days": 0.75
+  },
+  {
+    "Time": 32.18821080339215,
+    "Event": "Start Production",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 45,
+    "DC_Stock": 12,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 15,
+    "Remaining_Processing_Days": 0.75
+  },
+  {
+    "Time": 32.45930620487807,
+    "Event": "Customer Demand",
+    "Quantity": 18,
+    "RM_Stock": 0,
+    "Factory_Stock": 45,
+    "DC_Stock": 12
+  },
+  {
+    "Time": 32.45930620487807,
+    "Event": "Successful Sale",
+    "Quantity": 12,
+    "RM_Stock": 0,
+    "Factory_Stock": 45,
+    "DC_Stock": 0
+  },
+  {
+    "Time": 32.45930620487807,
+    "Event": "STOCKOUT",
+    "Quantity": 6,
+    "RM_Stock": 0,
+    "Factory_Stock": 45,
+    "DC_Stock": 0
+  },
+  {
+    "Time": 32.5,
+    "Event": "DC: Truck arrives",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 45,
+    "DC_Stock": 15,
+    "Shipment_Details": {
+      "shipment_id": 8,
+      "mode": "normal",
+      "requested_units": 74,
+      "dispatched_units": 15,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 32.93821080339215,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 45,
+    "DC_Stock": 15,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 15,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 32.93821080339215,
+    "Event": "End Production",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 60,
+    "DC_Stock": 15,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 32.93821080339215,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 60,
+    "DC_Stock": 15,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 33.0,
+    "Event": "IN TRANSIT: Truck departs (60u)",
+    "Quantity": 60,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 15,
+    "Shipment_Details": {
+      "shipment_id": 9,
+      "mode": "normal",
+      "requested_units": 85,
+      "dispatched_units": 60,
+      "expedited": false,
+      "limiting_constraints": [
+        "truck_capacity",
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 60
+    }
+  },
+  {
+    "Time": 33.032356146980106,
+    "Event": "Customer Demand",
+    "Quantity": 13,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 15
+  },
+  {
+    "Time": 33.032356146980106,
+    "Event": "Successful Sale",
+    "Quantity": 13,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 2
+  },
+  {
+    "Time": 33.35173841240327,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 2
+  },
+  {
+    "Time": 33.35173841240327,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 2,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 33.35173841240327,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 2,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 33.35173841240327,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 2,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 33.40173841240327,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 2,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 33.40173841240327,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 1,
+    "DC_Stock": 2,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 33.40173841240327,
+    "Event": "Batch Acquired",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 2,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 33.40173841240327,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 2,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 33.40173841240327,
+    "Event": "Start Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 2,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 34.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 60,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 62,
+    "Shipment_Details": {
+      "shipment_id": 9,
+      "mode": "normal",
+      "requested_units": 85,
+      "dispatched_units": 60,
+      "expedited": false,
+      "limiting_constraints": [
+        "truck_capacity",
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 34.10173841240327,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 62,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 34.10173841240327,
+    "Event": "End Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 62,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 34.10173841240327,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 62,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 36.552357510755925,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 62
+  },
+  {
+    "Time": 36.552357510755925,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 62,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 36.552357510755925,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 62,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 36.552357510755925,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 62,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 36.60235751075592,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 62,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 36.60235751075592,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 16,
+    "DC_Stock": 62,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 36.60235751075592,
+    "Event": "Batch Acquired",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 62,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 36.60235751075592,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 62,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 36.60235751075592,
+    "Event": "Start Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 62,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 36.67588931243502,
+    "Event": "Customer Demand",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 62
+  },
+  {
+    "Time": 36.67588931243502,
+    "Event": "Successful Sale",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 46
+  },
+  {
+    "Time": 36.99707622423316,
+    "Event": "Delivery Supplier Beta",
+    "Quantity": 30,
+    "RM_Stock": 30,
+    "Factory_Stock": 16,
+    "DC_Stock": 46
+  },
+  {
+    "Time": 37.0,
+    "Event": "IN TRANSIT: Truck departs (16u)",
+    "Quantity": 16,
+    "RM_Stock": 30,
+    "Factory_Stock": 0,
+    "DC_Stock": 46,
+    "Shipment_Details": {
+      "shipment_id": 10,
+      "mode": "normal",
+      "requested_units": 54,
+      "dispatched_units": 16,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 16
+    }
+  },
+  {
+    "Time": 37.302357510755925,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 30,
+    "Factory_Stock": 0,
+    "DC_Stock": 46,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 37.302357510755925,
+    "Event": "End Production",
+    "Quantity": 14,
+    "RM_Stock": 30,
+    "Factory_Stock": 14,
+    "DC_Stock": 46,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 37.302357510755925,
+    "Event": "Batch Acquired",
+    "Quantity": 30,
+    "RM_Stock": 0,
+    "Factory_Stock": 14,
+    "DC_Stock": 46,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 30,
+    "Remaining_Processing_Days": 1.5
+  },
+  {
+    "Time": 37.302357510755925,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 14,
+    "DC_Stock": 46,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 30,
+    "Remaining_Processing_Days": 1.5
+  },
+  {
+    "Time": 37.302357510755925,
+    "Event": "Start Production",
+    "Quantity": 30,
+    "RM_Stock": 0,
+    "Factory_Stock": 14,
+    "DC_Stock": 46,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 30,
+    "Remaining_Processing_Days": 1.5
+  },
+  {
+    "Time": 38.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 14,
+    "DC_Stock": 62,
+    "Shipment_Details": {
+      "shipment_id": 10,
+      "mode": "normal",
+      "requested_units": 54,
+      "dispatched_units": 16,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 38.802357510755925,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 14,
+    "DC_Stock": 62,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 30,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 38.802357510755925,
+    "Event": "End Production",
+    "Quantity": 30,
+    "RM_Stock": 0,
+    "Factory_Stock": 44,
+    "DC_Stock": 62,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 38.802357510755925,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 44,
+    "DC_Stock": 62,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 40.46515053789823,
+    "Event": "Customer Demand",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 44,
+    "DC_Stock": 62
+  },
+  {
+    "Time": 40.46515053789823,
+    "Event": "Successful Sale",
+    "Quantity": 21,
+    "RM_Stock": 0,
+    "Factory_Stock": 44,
+    "DC_Stock": 41
+  },
+  {
+    "Time": 40.5,
+    "Event": "IN TRANSIT: Truck departs (44u)",
+    "Quantity": 44,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 41,
+    "Shipment_Details": {
+      "shipment_id": 11,
+      "mode": "normal",
+      "requested_units": 59,
+      "dispatched_units": 44,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 44
+    }
+  },
+  {
+    "Time": 40.5902643674861,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 41
+  },
+  {
+    "Time": 40.5902643674861,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 41,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 40.5902643674861,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 41,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 40.5902643674861,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 41,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 40.6402643674861,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 0,
+    "DC_Stock": 41,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 40.6402643674861,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 1,
+    "DC_Stock": 41,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 40.6402643674861,
+    "Event": "Batch Acquired",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 41,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 40.6402643674861,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 41,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 40.6402643674861,
+    "Event": "Start Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 41,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 41.32929656719552,
+    "Event": "Customer Demand",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 41
+  },
+  {
+    "Time": 41.32929656719552,
+    "Event": "Successful Sale",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 25
+  },
+  {
+    "Time": 41.3402643674861,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 1,
+    "DC_Stock": 25,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 41.3402643674861,
+    "Event": "End Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 25,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 41.3402643674861,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 25,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 41.5,
+    "Event": "DC: Truck arrives",
+    "Quantity": 44,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 69,
+    "Shipment_Details": {
+      "shipment_id": 11,
+      "mode": "normal",
+      "requested_units": 59,
+      "dispatched_units": 44,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 43.38718859018755,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 69
+  },
+  {
+    "Time": 43.38718859018755,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 69,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 43.38718859018755,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 69,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 43.38718859018755,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 69,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 43.437188590187546,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 15,
+    "DC_Stock": 69,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 43.437188590187546,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 16,
+    "DC_Stock": 69,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 43.437188590187546,
+    "Event": "Batch Acquired",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 69,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 43.437188590187546,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 69,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 43.437188590187546,
+    "Event": "Start Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 69,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 43.90748675279862,
+    "Event": "Customer Demand",
+    "Quantity": 18,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 69
+  },
+  {
+    "Time": 43.90748675279862,
+    "Event": "Successful Sale",
+    "Quantity": 18,
+    "RM_Stock": 0,
+    "Factory_Stock": 16,
+    "DC_Stock": 51
+  },
+  {
+    "Time": 44.0,
+    "Event": "IN TRANSIT: Truck departs (16u)",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 51,
+    "Shipment_Details": {
+      "shipment_id": 12,
+      "mode": "normal",
+      "requested_units": 49,
+      "dispatched_units": 16,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 16
+    }
+  },
+  {
+    "Time": 44.13718859018755,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 51,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 44.13718859018755,
+    "Event": "End Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 14,
+    "DC_Stock": 51,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 44.13718859018755,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 14,
+    "DC_Stock": 51,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 44.515170098365935,
+    "Event": "Delivery Supplier Beta",
+    "Quantity": 30,
+    "RM_Stock": 29,
+    "Factory_Stock": 14,
+    "DC_Stock": 51
+  },
+  {
+    "Time": 44.515170098365935,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 14,
+    "DC_Stock": 51,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 44.515170098365935,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 29,
+    "Factory_Stock": 14,
+    "DC_Stock": 51,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 44.515170098365935,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 14,
+    "DC_Stock": 51,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 44.56517009836593,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 29,
+    "Factory_Stock": 14,
+    "DC_Stock": 51,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 44.56517009836593,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 29,
+    "Factory_Stock": 15,
+    "DC_Stock": 51,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 44.56517009836593,
+    "Event": "Batch Acquired",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 51,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 44.56517009836593,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 51,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 44.56517009836593,
+    "Event": "Start Production",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 51,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 1.4500000000000002
+  },
+  {
+    "Time": 45.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 67,
+    "Shipment_Details": {
+      "shipment_id": 12,
+      "mode": "normal",
+      "requested_units": 49,
+      "dispatched_units": 16,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 45.328605289522045,
+    "Event": "Customer Demand",
+    "Quantity": 12,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 67
+  },
+  {
+    "Time": 45.328605289522045,
+    "Event": "Successful Sale",
+    "Quantity": 12,
+    "RM_Stock": 0,
+    "Factory_Stock": 15,
+    "DC_Stock": 55
+  },
+  {
+    "Time": 45.5,
+    "Event": "IN TRANSIT: Truck departs (15u)",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 55,
+    "Shipment_Details": {
+      "shipment_id": 13,
+      "mode": "normal",
+      "requested_units": 45,
+      "dispatched_units": 15,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 15
+    }
+  },
+  {
+    "Time": 46.015170098365935,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 55,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 29,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 46.015170098365935,
+    "Event": "End Production",
+    "Quantity": 29,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 55,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 46.015170098365935,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 55,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 46.5,
+    "Event": "DC: Truck arrives",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 29,
+    "DC_Stock": 70,
+    "Shipment_Details": {
+      "shipment_id": 13,
+      "mode": "normal",
+      "requested_units": 45,
+      "dispatched_units": 15,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 46.68573280336115,
+    "Event": "Delivery Supplier Alpha",
+    "Quantity": 15,
+    "RM_Stock": 14,
+    "Factory_Stock": 29,
+    "DC_Stock": 70
+  },
+  {
+    "Time": 46.68573280336115,
+    "Event": "Batch Acquired",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 29,
+    "DC_Stock": 70,
+    "Factory_State": "STARVED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 46.68573280336115,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 29,
+    "DC_Stock": 70,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 46.68573280336115,
+    "Event": "Start Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 29,
+    "DC_Stock": 70,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.05
+  },
+  {
+    "Time": 46.735732803361145,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 14,
+    "Factory_Stock": 29,
+    "DC_Stock": 70,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 1,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 46.735732803361145,
+    "Event": "End Production",
+    "Quantity": 1,
+    "RM_Stock": 14,
+    "Factory_Stock": 30,
+    "DC_Stock": 70,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 46.735732803361145,
+    "Event": "Batch Acquired",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 30,
+    "DC_Stock": 70,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 46.735732803361145,
+    "Event": "Factory State: PRODUCING",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 30,
+    "DC_Stock": 70,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 46.735732803361145,
+    "Event": "Start Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 30,
+    "DC_Stock": 70,
+    "Factory_State": "PRODUCING",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.7000000000000001
+  },
+  {
+    "Time": 47.43573280336115,
+    "Event": "Factory State: BLOCKED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 30,
+    "DC_Stock": 70,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 14,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 47.43573280336115,
+    "Event": "End Production",
+    "Quantity": 14,
+    "RM_Stock": 0,
+    "Factory_Stock": 44,
+    "DC_Stock": 70,
+    "Factory_State": "BLOCKED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 47.43573280336115,
+    "Event": "Factory State: STARVED",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 44,
+    "DC_Stock": 70,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  },
+  {
+    "Time": 47.839082096794016,
+    "Event": "Customer Demand",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 44,
+    "DC_Stock": 70
+  },
+  {
+    "Time": 47.839082096794016,
+    "Event": "Successful Sale",
+    "Quantity": 15,
+    "RM_Stock": 0,
+    "Factory_Stock": 44,
+    "DC_Stock": 55
+  },
+  {
+    "Time": 48.0,
+    "Event": "IN TRANSIT: Truck departs (44u)",
+    "Quantity": 44,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 55,
+    "Shipment_Details": {
+      "shipment_id": 14,
+      "mode": "normal",
+      "requested_units": 45,
+      "dispatched_units": 44,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "reduced",
+      "in_transit_units": 44
+    }
+  },
+  {
+    "Time": 48.625228536111464,
+    "Event": "Customer Demand",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 55
+  },
+  {
+    "Time": 48.625228536111464,
+    "Event": "Successful Sale",
+    "Quantity": 16,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 39
+  },
+  {
+    "Time": 49.0,
+    "Event": "DC: Truck arrives",
+    "Quantity": 44,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 83,
+    "Shipment_Details": {
+      "shipment_id": 14,
+      "mode": "normal",
+      "requested_units": 45,
+      "dispatched_units": 44,
+      "expedited": false,
+      "limiting_constraints": [
+        "finished_goods"
+      ],
+      "status": "arrived",
+      "in_transit_units": 0
+    }
+  },
+  {
+    "Time": 50,
+    "Event": "Simulation End",
+    "Quantity": 0,
+    "RM_Stock": 0,
+    "Factory_Stock": 0,
+    "DC_Stock": 83,
+    "Factory_State": "STARVED",
+    "WIP_Units": 0,
+    "Remaining_Processing_Days": 0.0
+  }
+]

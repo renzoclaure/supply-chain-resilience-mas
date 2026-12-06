@@ -1,0 +1,51 @@
+{
+  "scope": "Physical inputs; not proof of run completion or deterministic AI responses",
+  "seed": 103,
+  "random_stream_version": "supply-chain-v1",
+  "random_streams": [
+    "supplier_alpha",
+    "supplier_beta",
+    "customer_arrivals",
+    "customer_quantities"
+  ],
+  "parameters": {
+    "SIM_DAYS": 50,
+    "DEFAULT_SEED": 42,
+    "SUPPLIER_ALPHA_QUANTITY": 15,
+    "SUPPLIER_ALPHA_INTERVAL": 3,
+    "SUPPLIER_BETA_QUANTITY": 30,
+    "SUPPLIER_BETA_INTERVAL": 7,
+    "PRODUCTION_DAYS_PER_UNIT": 0.05,
+    "DEMAND_MEAN_INTERVAL_DAYS": 2.0,
+    "DEMAND_MIN_UNITS": 10,
+    "DEMAND_MODE_UNITS": 18,
+    "DEMAND_MAX_UNITS": 25,
+    "RM_INIT": 80,
+    "FG_INIT": 40,
+    "SAFETY_STOCK": 60,
+    "MAX_CAPACITY": 100,
+    "TRUCK_CAPACITY": 60,
+    "DISASTER_START": 15,
+    "DISASTER_DURATION": 10,
+    "COST_PER_LOST_SALE": 100,
+    "SLA_MAX_DAYS": 3,
+    "PENALTY_COST": 10000,
+    "EXPEDITE_SHIPPING_COST": 2000
+  },
+  "python_version": "3.10.20",
+  "simpy_version": "4.1.1",
+  "source_sha256": {
+    "main.py": "3a945722d6ae69c0c780175bbb761e611982ec27a4ca01f8a8d7c3201c684a02",
+    "config.py": "6989768c410fe7d1eaa223280c57f3239de74786b942a5ccbf04fbf561beb96a",
+    "run_audit.py": "3bca668541bc632a61e416c534db659bf0308fc3fc3b9afb49355301c314430b",
+    "digital_twin/models.py": "ce3e7e45313a4ad05eb0611792e6fb89db574f56c9a00494a2f421e48ccacd87",
+    "digital_twin/telemetry.py": "b723de1a86acbfcc78f4129e3d7a9e99b904f518a940845f44789356cd53b1da",
+    "digital_twin/randomness.py": "3dbbba7bfa37f44ea43772e9eeca53e21a2a1411da6d436869eb9a87f2f6143f",
+    "ai_layer/twin_interface.py": "682553023a540cb30bb02e50572a531d268f478a577925bedf7fe90e137fc590",
+    "ai_layer/agents.py": "272d1a6dfdd3f43e38ff0a4e48192f0bcab8e1e7d080a9d7724bd0de2a3b3dd5",
+    "ai_layer/policy_store.py": "e319dfcd17cd7d1d900dadf50d4771e3cbd2798aafb855e72de3930600cc2d17",
+    "ai_layer/decision_schema.py": "521e8b552854cabfa620ab39199b2b6d2660c77ec9c8b97fce65e652e152f87e",
+    "build_vector_db.py": "fd7b672760b91f34dcb3f6bbe85e9321ec4a85a91856d91041caf22101581401",
+    "contingency_manual.txt": "72875f6476cae4f861085dced10fa82931782cb7d30aaf0f5306d635d610542b"
+  }
+}

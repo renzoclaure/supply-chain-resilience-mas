@@ -1,0 +1,74 @@
+[
+    {
+        "timestamp_day": 3.76,
+        "alert_type": "DC_STOCKOUT",
+        "severity_level": "HIGH",
+        "event_detail": "STOCKOUT",
+        "impact_units": 6,
+        "supply_chain_state": {
+            "available_raw_material": 0,
+            "factory_finished_goods": 0,
+            "dc_finished_goods": 0
+        }
+    },
+    {
+        "timestamp_day": 15,
+        "alert_type": "PRODUCTION_HALT",
+        "severity_level": "CRITICAL",
+        "event_detail": "DISRUPTION: Factory Failure",
+        "impact_units": 0,
+        "supply_chain_state": {
+            "available_raw_material": 0,
+            "factory_finished_goods": 1,
+            "dc_finished_goods": 59
+        }
+    },
+    {
+        "timestamp_day": 16.7,
+        "alert_type": "DC_STOCKOUT",
+        "severity_level": "HIGH",
+        "event_detail": "STOCKOUT",
+        "impact_units": 3,
+        "supply_chain_state": {
+            "available_raw_material": 30,
+            "factory_finished_goods": 0,
+            "dc_finished_goods": 0
+        }
+    },
+    {
+        "timestamp_day": 17.46,
+        "alert_type": "DC_STOCKOUT",
+        "severity_level": "HIGH",
+        "event_detail": "STOCKOUT",
+        "impact_units": 17,
+        "supply_chain_state": {
+            "available_raw_material": 30,
+            "factory_finished_goods": 0,
+            "dc_finished_goods": 0
+        }
+    },
+    {
+        "timestamp_day": 22.53,
+        "alert_type": "DC_STOCKOUT",
+        "severity_level": "HIGH",
+        "event_detail": "STOCKOUT",
+        "impact_units": 21,
+        "supply_chain_state": {
+            "available_raw_material": 60,
+            "factory_finished_goods": 0,
+            "dc_finished_goods": 0
+        }
+    },
+    {
+        "timestamp_day": 23.5,
+        "alert_type": "DC_STOCKOUT",
+        "severity_level": "HIGH",
+        "event_detail": "STOCKOUT",
+        "impact_units": 21,
+        "supply_chain_state": {
+            "available_raw_material": 60,
+            "factory_finished_goods": 0,
+            "dc_finished_goods": 0
+        }
+    }
+]

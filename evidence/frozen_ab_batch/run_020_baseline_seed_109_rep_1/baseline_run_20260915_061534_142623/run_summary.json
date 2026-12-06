@@ -1,0 +1,46 @@
+{
+  "schema_version": "run-summary-v1",
+  "seed": 109,
+  "requested_horizon_days": 50,
+  "simulated_until_day": 50,
+  "status": "complete",
+  "started_at_utc": "2026-09-15T06:15:34.173566+00:00",
+  "finished_at_utc": "2026-09-15T06:15:37.885683+00:00",
+  "wall_time_seconds": 3.712446,
+  "error": null,
+  "metrics": {
+    "service": {
+      "demand_units": 519,
+      "fulfilled_units": 487,
+      "lost_units": 32,
+      "fill_rate_pct": 93.83429672447014
+    },
+    "factory": {
+      "observed_days": 50,
+      "production_days": 23.5,
+      "starvation_days": 16.5,
+      "breakdown_days": 10.0,
+      "blocked_days": 0.0,
+      "utilization_pct": 47.0
+    }
+  },
+  "cognitive_configuration": {
+    "provider": null,
+    "controller": "fixed_sS_and_supplier_lots"
+  },
+  "dependency_versions": {
+    "simpy": "4.1.1",
+    "langgraph": "1.1.9",
+    "langchain-openai": "1.2.2",
+    "openai": "2.38.0",
+    "pydantic": "2.13.3",
+    "langchain-core": "1.4.8",
+    "langchain-chroma": "1.1.0",
+    "chromadb": "1.5.9",
+    "langchain-huggingface": "1.2.2"
+  },
+  "cognitive_cycles": [],
+  "timing_scope": "Run wall time includes initialization, simulation, cognitive calls and exports; cycle wall time includes retrieval, provider retries and deliberate pauses. Neither is simulated time or pure model-inference latency.",
+  "stage": "complete",
+  "treatment": "baseline"
+}

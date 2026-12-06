@@ -1,0 +1,338 @@
+{
+  "plan": {
+    "protocol_version": "paired-ab-v4-openai-isolated-io-retry",
+    "mode": "paired",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "measurement": {
+      "rolling_window_days": 5,
+      "service_target_pct": 95.0,
+      "sustained_observations": 3
+    },
+    "runs": [
+      {
+        "seed": 100,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 100,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 101,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 101,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 102,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 102,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 103,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 103,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 104,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 104,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 105,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 105,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 106,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 106,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 107,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 107,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 108,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 108,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 109,
+        "treatment": "mas",
+        "replicate": 1
+      },
+      {
+        "seed": 109,
+        "treatment": "baseline",
+        "replicate": 1
+      },
+      {
+        "seed": 100,
+        "treatment": "mas",
+        "replicate": 2
+      },
+      {
+        "seed": 100,
+        "treatment": "mas",
+        "replicate": 3
+      }
+    ],
+    "baseline": "Unchanged supplier lots and original automatic DC (s,S) replenishment.",
+    "comparison_scope": "MAS interventions added to the same physical heuristic; not every ERP, not a RAG or multi-agent ablation.",
+    "actuation_delay_scope": "MAS interventions retain 0.5 simulated day delay. Baseline has no additional management action; physical replenishment is identical.",
+    "retries": "No automatic run replacement. SDK request retries remain part of the MAS treatment.",
+    "process_isolation": "Each replicate runs in a fresh Python process. Baseline processes do not load cognitive dependencies, and no in-memory state crosses replicates.",
+    "bullwhip": "Not measured: the twin has no upstream purchase-order series. This is an explicit study limitation; supplier deliveries are not used as a proxy for orders."
+  },
+  "source_sha256": {
+    "main.py": "3a945722d6ae69c0c780175bbb761e611982ec27a4ca01f8a8d7c3201c684a02",
+    "config.py": "6989768c410fe7d1eaa223280c57f3239de74786b942a5ccbf04fbf561beb96a",
+    "run_audit.py": "3bca668541bc632a61e416c534db659bf0308fc3fc3b9afb49355301c314430b",
+    "digital_twin/models.py": "ce3e7e45313a4ad05eb0611792e6fb89db574f56c9a00494a2f421e48ccacd87",
+    "digital_twin/randomness.py": "3dbbba7bfa37f44ea43772e9eeca53e21a2a1411da6d436869eb9a87f2f6143f",
+    "digital_twin/telemetry.py": "b723de1a86acbfcc78f4129e3d7a9e99b904f518a940845f44789356cd53b1da",
+    "ai_layer/agents.py": "272d1a6dfdd3f43e38ff0a4e48192f0bcab8e1e7d080a9d7724bd0de2a3b3dd5",
+    "ai_layer/twin_interface.py": "682553023a540cb30bb02e50572a531d268f478a577925bedf7fe90e137fc590",
+    "ai_layer/decision_schema.py": "521e8b552854cabfa620ab39199b2b6d2660c77ec9c8b97fce65e652e152f87e",
+    "ai_layer/policy_store.py": "e319dfcd17cd7d1d900dadf50d4771e3cbd2798aafb855e72de3930600cc2d17",
+    "contingency_manual.txt": "72875f6476cae4f861085dced10fa82931782cb7d30aaf0f5306d635d610542b",
+    "io_utils.py": "df501effdbf75743e2f175476f87de6d46fb6a76333ffe8aed7a7d4d7c8a7d2f",
+    "experiments/protocol.py": "68b189c009076c712ede49029da4c1fb10f19ec608dbb6e937dc7e98b437ee18",
+    "experiments/metrics.py": "d808aa3fef34838b8291718d3d03ce9281297c9f904d0743b3df83ef5ab03bd1",
+    "experiments/ab.py": "db55803685211f3b70018f72d101feea95227a30ed921e808a770ab322bdb851",
+    "experiments/reporting.py": "08fa1958cf1a833ac435f2ac05954d9443b831811debc573811cd12077694779"
+  },
+  "status": "complete",
+  "runs": [
+    {
+      "seed": 100,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_001_baseline_seed_100_rep_1\\baseline_run_20260915_053909_697198",
+      "error_type": null
+    },
+    {
+      "seed": 100,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_002_mas_seed_100_rep_1\\mas_run_20260915_053922_484205",
+      "error_type": null
+    },
+    {
+      "seed": 101,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_003_mas_seed_101_rep_1\\mas_run_20260915_054209_593473",
+      "error_type": null
+    },
+    {
+      "seed": 101,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_004_baseline_seed_101_rep_1\\baseline_run_20260915_054359_624612",
+      "error_type": null
+    },
+    {
+      "seed": 102,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_005_baseline_seed_102_rep_1\\baseline_run_20260915_054405_026981",
+      "error_type": null
+    },
+    {
+      "seed": 102,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_006_mas_seed_102_rep_1\\mas_run_20260915_054410_956367",
+      "error_type": null
+    },
+    {
+      "seed": 103,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_007_mas_seed_103_rep_1\\mas_run_20260915_055110_354430",
+      "error_type": null
+    },
+    {
+      "seed": 103,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_008_baseline_seed_103_rep_1\\baseline_run_20260915_055251_282104",
+      "error_type": null
+    },
+    {
+      "seed": 104,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_009_baseline_seed_104_rep_1\\baseline_run_20260915_055256_291394",
+      "error_type": null
+    },
+    {
+      "seed": 104,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_010_mas_seed_104_rep_1\\mas_run_20260915_055301_344183",
+      "error_type": null
+    },
+    {
+      "seed": 105,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_011_mas_seed_105_rep_1\\mas_run_20260915_055449_230065",
+      "error_type": null
+    },
+    {
+      "seed": 105,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_012_baseline_seed_105_rep_1\\baseline_run_20260915_055852_041791",
+      "error_type": null
+    },
+    {
+      "seed": 106,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_013_baseline_seed_106_rep_1\\baseline_run_20260915_055857_277645",
+      "error_type": null
+    },
+    {
+      "seed": 106,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_014_mas_seed_106_rep_1\\mas_run_20260915_055902_556245",
+      "error_type": null
+    },
+    {
+      "seed": 107,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_015_mas_seed_107_rep_1\\mas_run_20260915_060350_201919",
+      "error_type": null
+    },
+    {
+      "seed": 107,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_016_baseline_seed_107_rep_1\\baseline_run_20260915_060540_626476",
+      "error_type": null
+    },
+    {
+      "seed": 108,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_017_baseline_seed_108_rep_1\\baseline_run_20260915_060545_392568",
+      "error_type": null
+    },
+    {
+      "seed": 108,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_018_mas_seed_108_rep_1\\mas_run_20260915_060550_127427",
+      "error_type": null
+    },
+    {
+      "seed": 109,
+      "treatment": "mas",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_019_mas_seed_109_rep_1\\mas_run_20260915_060854_571107",
+      "error_type": null
+    },
+    {
+      "seed": 109,
+      "treatment": "baseline",
+      "replicate": 1,
+      "status": "complete",
+      "run_directory": "run_020_baseline_seed_109_rep_1\\baseline_run_20260915_061534_142623",
+      "error_type": null
+    },
+    {
+      "seed": 100,
+      "treatment": "mas",
+      "replicate": 2,
+      "status": "complete",
+      "run_directory": "run_021_mas_seed_100_rep_2\\mas_run_20260915_061539_735993",
+      "error_type": null
+    },
+    {
+      "seed": 100,
+      "treatment": "mas",
+      "replicate": 3,
+      "status": "complete",
+      "run_directory": "run_022_mas_seed_100_rep_3\\mas_run_20260915_061713_122767",
+      "error_type": null
+    }
+  ]
+}

@@ -1,0 +1,5698 @@
+{
+  "protocol_version": "paired-ab-v4-openai-isolated-io-retry",
+  "batch_status": "complete",
+  "planned_runs": 22,
+  "attempted_runs": 22,
+  "complete_runs": 22,
+  "completion_rate_of_attempts_pct": 100.0,
+  "verified_pairs": 10,
+  "pairs": [
+    {
+      "seed": 100,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 0,
+        "recovery_days_recovered_pairs_only": null
+      },
+      "recovery_status": {
+        "baseline": "no_observed_breach",
+        "mas": "no_observed_breach"
+      }
+    },
+    {
+      "seed": 101,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 0,
+        "recovery_days_recovered_pairs_only": null
+      },
+      "recovery_status": {
+        "baseline": "no_observed_breach",
+        "mas": "no_observed_breach"
+      }
+    },
+    {
+      "seed": 102,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.19493177387914784,
+        "lost_units": -1,
+        "partial_cost_proxy_usd": 1900,
+        "recovery_days_recovered_pairs_only": 0
+      },
+      "recovery_status": {
+        "baseline": "recovered",
+        "mas": "recovered"
+      }
+    },
+    {
+      "seed": 103,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 2000,
+        "recovery_days_recovered_pairs_only": null
+      },
+      "recovery_status": {
+        "baseline": "no_observed_breach",
+        "mas": "no_observed_breach"
+      }
+    },
+    {
+      "seed": 104,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 2000,
+        "recovery_days_recovered_pairs_only": null
+      },
+      "recovery_status": {
+        "baseline": "no_observed_breach",
+        "mas": "no_observed_breach"
+      }
+    },
+    {
+      "seed": 105,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 2000,
+        "recovery_days_recovered_pairs_only": 0
+      },
+      "recovery_status": {
+        "baseline": "recovered",
+        "mas": "recovered"
+      }
+    },
+    {
+      "seed": 106,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 0,
+        "recovery_days_recovered_pairs_only": 0
+      },
+      "recovery_status": {
+        "baseline": "recovered",
+        "mas": "recovered"
+      }
+    },
+    {
+      "seed": 107,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 0,
+        "recovery_days_recovered_pairs_only": null
+      },
+      "recovery_status": {
+        "baseline": "no_observed_breach",
+        "mas": "no_observed_breach"
+      }
+    },
+    {
+      "seed": 108,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 0,
+        "recovery_days_recovered_pairs_only": 0
+      },
+      "recovery_status": {
+        "baseline": "recovered",
+        "mas": "recovered"
+      }
+    },
+    {
+      "seed": 109,
+      "status": "verified",
+      "differences_mas_minus_baseline": {
+        "fill_rate_percentage_points": 0.0,
+        "lost_units": 0,
+        "partial_cost_proxy_usd": 0,
+        "recovery_days_recovered_pairs_only": 0
+      },
+      "recovery_status": {
+        "baseline": "recovered",
+        "mas": "recovered"
+      }
+    }
+  ],
+  "paired_descriptive_statistics": {
+    "fill_rate_percentage_points": {
+      "n": 10,
+      "mean": 0.019493177387914784,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.19493177387914784,
+      "sample_sd": 0.06164283937950232
+    },
+    "lost_units": {
+      "n": 10,
+      "mean": -0.1,
+      "median": 0.0,
+      "min": -1,
+      "max": 0,
+      "sample_sd": 0.31622776601683794
+    },
+    "partial_cost_proxy_usd": {
+      "n": 10,
+      "mean": 790,
+      "median": 0.0,
+      "min": 0,
+      "max": 2000,
+      "sample_sd": 1020.2940752547768
+    },
+    "recovery_days_recovered_pairs_only": {
+      "n": 5,
+      "mean": 0,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "sample_sd": 0.0
+    }
+  },
+  "recovery_status_counts_first_replicates": {
+    "baseline": {
+      "no_observed_breach": 5,
+      "recovered": 5
+    },
+    "mas": {
+      "no_observed_breach": 5,
+      "recovered": 5
+    }
+  },
+  "runs": [
+    {
+      "seed": 100,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 10.79806,
+      "outcomes": {
+        "service": {
+          "demand_units": 386,
+          "fulfilled_units": 386,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 44,
+              "fulfilled_units": 44,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 48,
+              "fulfilled_units": 48,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 81,
+              "fulfilled_units": 81,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 81,
+              "fulfilled_units": 81,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 68,
+              "fulfilled_units": 68,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 88,
+              "fulfilled_units": 88,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 89,
+              "fulfilled_units": 89,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 88,
+              "fulfilled_units": 88,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 106,
+              "fulfilled_units": 106,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 126,
+              "fulfilled_units": 126,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 91,
+              "fulfilled_units": 91,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 70,
+              "fulfilled_units": 70,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 38,
+              "fulfilled_units": 38,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 40,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 73,
+              "fulfilled_units": 73,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 100,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 163.579618,
+      "outcomes": {
+        "service": {
+          "demand_units": 386,
+          "fulfilled_units": 386,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 44,
+              "fulfilled_units": 44,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 48,
+              "fulfilled_units": 48,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 81,
+              "fulfilled_units": 81,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 81,
+              "fulfilled_units": 81,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 68,
+              "fulfilled_units": 68,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 88,
+              "fulfilled_units": 88,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 89,
+              "fulfilled_units": 89,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 88,
+              "fulfilled_units": 88,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 106,
+              "fulfilled_units": 106,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 126,
+              "fulfilled_units": 126,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 91,
+              "fulfilled_units": 91,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 70,
+              "fulfilled_units": 70,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 38,
+              "fulfilled_units": 38,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 40,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 73,
+              "fulfilled_units": 73,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 101,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 106.309388,
+      "outcomes": {
+        "service": {
+          "demand_units": 376,
+          "fulfilled_units": 376,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 21,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 22,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 23,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 48,
+              "fulfilled_units": 48,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 33,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 34,
+              "demand_units": 19,
+              "fulfilled_units": 19,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 41,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 42,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 43,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 44,
+              "demand_units": 23,
+              "fulfilled_units": 23,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 23,
+              "fulfilled_units": 23,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 35,
+              "fulfilled_units": 35,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 89,
+              "fulfilled_units": 89,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 87,
+              "fulfilled_units": 87,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 87,
+              "fulfilled_units": 87,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 101,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 3.454131,
+      "outcomes": {
+        "service": {
+          "demand_units": 376,
+          "fulfilled_units": 376,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 21,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 22,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 23,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 48,
+              "fulfilled_units": 48,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 33,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 34,
+              "demand_units": 19,
+              "fulfilled_units": 19,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 41,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 42,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 43,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 44,
+              "demand_units": 23,
+              "fulfilled_units": 23,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 23,
+              "fulfilled_units": 23,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 35,
+              "fulfilled_units": 35,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 89,
+              "fulfilled_units": 89,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 87,
+              "fulfilled_units": 87,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 87,
+              "fulfilled_units": 87,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 102,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 3.931753,
+      "outcomes": {
+        "service": {
+          "demand_units": 513,
+          "fulfilled_units": 444,
+          "lost_units": 69,
+          "fill_rate_pct": 86.54970760233918
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 20,
+          "confirmation_day": 34,
+          "recovery_days_from_disruption": 19,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 80,
+              "fulfilled_units": 59,
+              "lost_units": 21,
+              "fill_rate_pct": 73.75
+            },
+            {
+              "day": 21,
+              "demand_units": 36,
+              "fulfilled_units": 15,
+              "lost_units": 21,
+              "fill_rate_pct": 41.666666666666664
+            },
+            {
+              "day": 22,
+              "demand_units": 18,
+              "fulfilled_units": 0,
+              "lost_units": 18,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 23,
+              "demand_units": 21,
+              "fulfilled_units": 0,
+              "lost_units": 21,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 24,
+              "demand_units": 42,
+              "fulfilled_units": 0,
+              "lost_units": 42,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 25,
+              "demand_units": 42,
+              "fulfilled_units": 0,
+              "lost_units": 42,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 26,
+              "demand_units": 42,
+              "fulfilled_units": 0,
+              "lost_units": 42,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 27,
+              "demand_units": 42,
+              "fulfilled_units": 0,
+              "lost_units": 42,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 28,
+              "demand_units": 21,
+              "fulfilled_units": 0,
+              "lost_units": 21,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 29,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 30,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 31,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 32,
+              "demand_units": 11,
+              "fulfilled_units": 11,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 38,
+              "fulfilled_units": 38,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 109,
+              "fulfilled_units": 109,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 69,
+              "fulfilled_units": 69,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 6900,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 6900,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 102,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 415.912148,
+      "outcomes": {
+        "service": {
+          "demand_units": 513,
+          "fulfilled_units": 445,
+          "lost_units": 68,
+          "fill_rate_pct": 86.74463937621833
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 20,
+          "confirmation_day": 34,
+          "recovery_days_from_disruption": 19,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 80,
+              "fulfilled_units": 60,
+              "lost_units": 20,
+              "fill_rate_pct": 75.0
+            },
+            {
+              "day": 21,
+              "demand_units": 36,
+              "fulfilled_units": 16,
+              "lost_units": 20,
+              "fill_rate_pct": 44.44444444444444
+            },
+            {
+              "day": 22,
+              "demand_units": 18,
+              "fulfilled_units": 1,
+              "lost_units": 17,
+              "fill_rate_pct": 5.555555555555555
+            },
+            {
+              "day": 23,
+              "demand_units": 21,
+              "fulfilled_units": 0,
+              "lost_units": 21,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 24,
+              "demand_units": 42,
+              "fulfilled_units": 0,
+              "lost_units": 42,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 25,
+              "demand_units": 42,
+              "fulfilled_units": 0,
+              "lost_units": 42,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 26,
+              "demand_units": 42,
+              "fulfilled_units": 0,
+              "lost_units": 42,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 27,
+              "demand_units": 42,
+              "fulfilled_units": 0,
+              "lost_units": 42,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 28,
+              "demand_units": 21,
+              "fulfilled_units": 0,
+              "lost_units": 21,
+              "fill_rate_pct": 0.0
+            },
+            {
+              "day": 29,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 30,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 31,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 32,
+              "demand_units": 11,
+              "fulfilled_units": 11,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 38,
+              "fulfilled_units": 38,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 109,
+              "fulfilled_units": 109,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 69,
+              "fulfilled_units": 69,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 6800,
+          "expedited_departures": 1,
+          "expedited_freight_proxy_usd": 2000,
+          "partial_cost_proxy_usd": 8800,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 103,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 97.286421,
+      "outcomes": {
+        "service": {
+          "demand_units": 379,
+          "fulfilled_units": 379,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 28,
+              "fulfilled_units": 28,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 25,
+              "fulfilled_units": 25,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 22,
+              "fulfilled_units": 22,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 22,
+              "fulfilled_units": 22,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 29,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 30,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 31,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 32,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 85,
+              "fulfilled_units": 85,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 85,
+              "fulfilled_units": 85,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 107,
+              "fulfilled_units": 107,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 70,
+              "fulfilled_units": 70,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 35,
+              "fulfilled_units": 35,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 46,
+              "fulfilled_units": 46,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 79,
+              "fulfilled_units": 79,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 79,
+              "fulfilled_units": 79,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 66,
+              "fulfilled_units": 66,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 77,
+              "fulfilled_units": 77,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 64,
+              "fulfilled_units": 64,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 1,
+          "expedited_freight_proxy_usd": 2000,
+          "partial_cost_proxy_usd": 2000,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 103,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 3.218664,
+      "outcomes": {
+        "service": {
+          "demand_units": 379,
+          "fulfilled_units": 379,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 28,
+              "fulfilled_units": 28,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 25,
+              "fulfilled_units": 25,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 22,
+              "fulfilled_units": 22,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 22,
+              "fulfilled_units": 22,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 29,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 30,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 31,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 32,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 85,
+              "fulfilled_units": 85,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 85,
+              "fulfilled_units": 85,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 107,
+              "fulfilled_units": 107,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 70,
+              "fulfilled_units": 70,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 35,
+              "fulfilled_units": 35,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 46,
+              "fulfilled_units": 46,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 79,
+              "fulfilled_units": 79,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 79,
+              "fulfilled_units": 79,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 66,
+              "fulfilled_units": 66,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 77,
+              "fulfilled_units": 77,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 64,
+              "fulfilled_units": 64,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 104,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 3.275403,
+      "outcomes": {
+        "service": {
+          "demand_units": 334,
+          "fulfilled_units": 334,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 35,
+              "fulfilled_units": 35,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 35,
+              "fulfilled_units": 35,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 40,
+              "fulfilled_units": 40,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 40,
+              "fulfilled_units": 40,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 59,
+              "fulfilled_units": 59,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 59,
+              "fulfilled_units": 59,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 68,
+              "fulfilled_units": 68,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 68,
+              "fulfilled_units": 68,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 67,
+              "fulfilled_units": 67,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 87,
+              "fulfilled_units": 87,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 69,
+              "fulfilled_units": 69,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 52,
+              "fulfilled_units": 52,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 52,
+              "fulfilled_units": 52,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 50,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 104,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 104.160417,
+      "outcomes": {
+        "service": {
+          "demand_units": 334,
+          "fulfilled_units": 334,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 35,
+              "fulfilled_units": 35,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 35,
+              "fulfilled_units": 35,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 40,
+              "fulfilled_units": 40,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 40,
+              "fulfilled_units": 40,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 59,
+              "fulfilled_units": 59,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 59,
+              "fulfilled_units": 59,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 68,
+              "fulfilled_units": 68,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 68,
+              "fulfilled_units": 68,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 67,
+              "fulfilled_units": 67,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 87,
+              "fulfilled_units": 87,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 69,
+              "fulfilled_units": 69,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 52,
+              "fulfilled_units": 52,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 52,
+              "fulfilled_units": 52,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 50,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 1,
+          "expedited_freight_proxy_usd": 2000,
+          "partial_cost_proxy_usd": 2000,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 105,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 238.981459,
+      "outcomes": {
+        "service": {
+          "demand_units": 536,
+          "fulfilled_units": 501,
+          "lost_units": 35,
+          "fill_rate_pct": 93.47014925373135
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 30,
+          "confirmation_day": 38,
+          "recovery_days_from_disruption": 23,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 41,
+              "fulfilled_units": 41,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 41,
+              "fulfilled_units": 41,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 89,
+              "fulfilled_units": 68,
+              "lost_units": 21,
+              "fill_rate_pct": 76.40449438202248
+            },
+            {
+              "day": 31,
+              "demand_units": 99,
+              "fulfilled_units": 64,
+              "lost_units": 35,
+              "fill_rate_pct": 64.64646464646465
+            },
+            {
+              "day": 32,
+              "demand_units": 121,
+              "fulfilled_units": 86,
+              "lost_units": 35,
+              "fill_rate_pct": 71.07438016528926
+            },
+            {
+              "day": 33,
+              "demand_units": 121,
+              "fulfilled_units": 86,
+              "lost_units": 35,
+              "fill_rate_pct": 71.07438016528926
+            },
+            {
+              "day": 34,
+              "demand_units": 121,
+              "fulfilled_units": 86,
+              "lost_units": 35,
+              "fill_rate_pct": 71.07438016528926
+            },
+            {
+              "day": 35,
+              "demand_units": 83,
+              "fulfilled_units": 69,
+              "lost_units": 14,
+              "fill_rate_pct": 83.13253012048193
+            },
+            {
+              "day": 36,
+              "demand_units": 52,
+              "fulfilled_units": 52,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 30,
+              "fulfilled_units": 30,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 44,
+              "fulfilled_units": 44,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 61,
+              "fulfilled_units": 61,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 61,
+              "fulfilled_units": 61,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 57,
+              "fulfilled_units": 57,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 3500,
+          "expedited_departures": 1,
+          "expedited_freight_proxy_usd": 2000,
+          "partial_cost_proxy_usd": 5500,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 105,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 3.44137,
+      "outcomes": {
+        "service": {
+          "demand_units": 536,
+          "fulfilled_units": 501,
+          "lost_units": 35,
+          "fill_rate_pct": 93.47014925373135
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 30,
+          "confirmation_day": 38,
+          "recovery_days_from_disruption": 23,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 41,
+              "fulfilled_units": 41,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 41,
+              "fulfilled_units": 41,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 89,
+              "fulfilled_units": 68,
+              "lost_units": 21,
+              "fill_rate_pct": 76.40449438202248
+            },
+            {
+              "day": 31,
+              "demand_units": 99,
+              "fulfilled_units": 64,
+              "lost_units": 35,
+              "fill_rate_pct": 64.64646464646465
+            },
+            {
+              "day": 32,
+              "demand_units": 121,
+              "fulfilled_units": 86,
+              "lost_units": 35,
+              "fill_rate_pct": 71.07438016528926
+            },
+            {
+              "day": 33,
+              "demand_units": 121,
+              "fulfilled_units": 86,
+              "lost_units": 35,
+              "fill_rate_pct": 71.07438016528926
+            },
+            {
+              "day": 34,
+              "demand_units": 121,
+              "fulfilled_units": 86,
+              "lost_units": 35,
+              "fill_rate_pct": 71.07438016528926
+            },
+            {
+              "day": 35,
+              "demand_units": 83,
+              "fulfilled_units": 69,
+              "lost_units": 14,
+              "fill_rate_pct": 83.13253012048193
+            },
+            {
+              "day": 36,
+              "demand_units": 52,
+              "fulfilled_units": 52,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 30,
+              "fulfilled_units": 30,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 44,
+              "fulfilled_units": 44,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 61,
+              "fulfilled_units": 61,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 61,
+              "fulfilled_units": 61,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 57,
+              "fulfilled_units": 57,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 3500,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 3500,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 106,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 3.465618,
+      "outcomes": {
+        "service": {
+          "demand_units": 496,
+          "fulfilled_units": 478,
+          "lost_units": 18,
+          "fill_rate_pct": 96.37096774193549
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 31,
+          "confirmation_day": 39,
+          "recovery_days_from_disruption": 24,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 74,
+              "fulfilled_units": 74,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 72,
+              "fulfilled_units": 72,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 89,
+              "fulfilled_units": 89,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 72,
+              "fulfilled_units": 72,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 72,
+              "fulfilled_units": 72,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 59,
+              "fulfilled_units": 59,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 36,
+              "fulfilled_units": 33,
+              "lost_units": 3,
+              "fill_rate_pct": 91.66666666666667
+            },
+            {
+              "day": 32,
+              "demand_units": 51,
+              "fulfilled_units": 33,
+              "lost_units": 18,
+              "fill_rate_pct": 64.70588235294117
+            },
+            {
+              "day": 33,
+              "demand_units": 51,
+              "fulfilled_units": 33,
+              "lost_units": 18,
+              "fill_rate_pct": 64.70588235294117
+            },
+            {
+              "day": 34,
+              "demand_units": 31,
+              "fulfilled_units": 13,
+              "lost_units": 18,
+              "fill_rate_pct": 41.935483870967744
+            },
+            {
+              "day": 35,
+              "demand_units": 31,
+              "fulfilled_units": 13,
+              "lost_units": 18,
+              "fill_rate_pct": 41.935483870967744
+            },
+            {
+              "day": 36,
+              "demand_units": 35,
+              "fulfilled_units": 20,
+              "lost_units": 15,
+              "fill_rate_pct": 57.142857142857146
+            },
+            {
+              "day": 37,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 78,
+              "fulfilled_units": 78,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 57,
+              "fulfilled_units": 57,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 57,
+              "fulfilled_units": 57,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 53,
+              "fulfilled_units": 53,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 1800,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 1800,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 106,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 284.202578,
+      "outcomes": {
+        "service": {
+          "demand_units": 496,
+          "fulfilled_units": 478,
+          "lost_units": 18,
+          "fill_rate_pct": 96.37096774193549
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 31,
+          "confirmation_day": 39,
+          "recovery_days_from_disruption": 24,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 74,
+              "fulfilled_units": 74,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 72,
+              "fulfilled_units": 72,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 89,
+              "fulfilled_units": 89,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 72,
+              "fulfilled_units": 72,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 72,
+              "fulfilled_units": 72,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 59,
+              "fulfilled_units": 59,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 36,
+              "fulfilled_units": 33,
+              "lost_units": 3,
+              "fill_rate_pct": 91.66666666666667
+            },
+            {
+              "day": 32,
+              "demand_units": 51,
+              "fulfilled_units": 33,
+              "lost_units": 18,
+              "fill_rate_pct": 64.70588235294117
+            },
+            {
+              "day": 33,
+              "demand_units": 51,
+              "fulfilled_units": 33,
+              "lost_units": 18,
+              "fill_rate_pct": 64.70588235294117
+            },
+            {
+              "day": 34,
+              "demand_units": 31,
+              "fulfilled_units": 13,
+              "lost_units": 18,
+              "fill_rate_pct": 41.935483870967744
+            },
+            {
+              "day": 35,
+              "demand_units": 31,
+              "fulfilled_units": 13,
+              "lost_units": 18,
+              "fill_rate_pct": 41.935483870967744
+            },
+            {
+              "day": 36,
+              "demand_units": 35,
+              "fulfilled_units": 20,
+              "lost_units": 15,
+              "fill_rate_pct": 57.142857142857146
+            },
+            {
+              "day": 37,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 78,
+              "fulfilled_units": 78,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 57,
+              "fulfilled_units": 57,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 57,
+              "fulfilled_units": 57,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 71,
+              "fulfilled_units": 71,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 53,
+              "fulfilled_units": 53,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 31,
+              "fulfilled_units": 31,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 1800,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 1800,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 107,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 106.740948,
+      "outcomes": {
+        "service": {
+          "demand_units": 430,
+          "fulfilled_units": 430,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 11,
+              "fulfilled_units": 11,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 26,
+              "fulfilled_units": 26,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 26,
+              "fulfilled_units": 26,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 22,
+              "fulfilled_units": 22,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 22,
+              "fulfilled_units": 22,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 42,
+              "fulfilled_units": 42,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 25,
+              "fulfilled_units": 25,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 25,
+              "fulfilled_units": 25,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 57,
+              "fulfilled_units": 57,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 19,
+              "fulfilled_units": 19,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 14,
+              "fulfilled_units": 14,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 79,
+              "fulfilled_units": 79,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 107,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 2.948124,
+      "outcomes": {
+        "service": {
+          "demand_units": 430,
+          "fulfilled_units": 430,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 11,
+              "fulfilled_units": 11,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 26,
+              "fulfilled_units": 26,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 26,
+              "fulfilled_units": 26,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 22,
+              "fulfilled_units": 22,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 22,
+              "fulfilled_units": 22,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 42,
+              "fulfilled_units": 42,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 39,
+              "fulfilled_units": 39,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 25,
+              "fulfilled_units": 25,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 25,
+              "fulfilled_units": 25,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 57,
+              "fulfilled_units": 57,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 51,
+              "fulfilled_units": 51,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 19,
+              "fulfilled_units": 19,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 33,
+              "fulfilled_units": 33,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 14,
+              "fulfilled_units": 14,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 79,
+              "fulfilled_units": 79,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 108,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 2.963525,
+      "outcomes": {
+        "service": {
+          "demand_units": 364,
+          "fulfilled_units": 357,
+          "lost_units": 7,
+          "fill_rate_pct": 98.07692307692308
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 24,
+          "confirmation_day": 31,
+          "recovery_days_from_disruption": 16,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 21,
+              "fulfilled_units": 21,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 89,
+              "fulfilled_units": 82,
+              "lost_units": 7,
+              "fill_rate_pct": 92.13483146067416
+            },
+            {
+              "day": 25,
+              "demand_units": 89,
+              "fulfilled_units": 82,
+              "lost_units": 7,
+              "fill_rate_pct": 92.13483146067416
+            },
+            {
+              "day": 26,
+              "demand_units": 89,
+              "fulfilled_units": 82,
+              "lost_units": 7,
+              "fill_rate_pct": 92.13483146067416
+            },
+            {
+              "day": 27,
+              "demand_units": 83,
+              "fulfilled_units": 76,
+              "lost_units": 7,
+              "fill_rate_pct": 91.56626506024097
+            },
+            {
+              "day": 28,
+              "demand_units": 63,
+              "fulfilled_units": 56,
+              "lost_units": 7,
+              "fill_rate_pct": 88.88888888888889
+            },
+            {
+              "day": 29,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 61,
+              "fulfilled_units": 61,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 64,
+              "fulfilled_units": 64,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 70,
+              "fulfilled_units": 70,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 52,
+              "fulfilled_units": 52,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 38,
+              "fulfilled_units": 38,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 45,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 46,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 47,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 48,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 700,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 700,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 108,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 181.054826,
+      "outcomes": {
+        "service": {
+          "demand_units": 364,
+          "fulfilled_units": 357,
+          "lost_units": 7,
+          "fill_rate_pct": 98.07692307692308
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 24,
+          "confirmation_day": 31,
+          "recovery_days_from_disruption": 16,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 18,
+              "fulfilled_units": 18,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 21,
+              "fulfilled_units": 21,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 89,
+              "fulfilled_units": 82,
+              "lost_units": 7,
+              "fill_rate_pct": 92.13483146067416
+            },
+            {
+              "day": 25,
+              "demand_units": 89,
+              "fulfilled_units": 82,
+              "lost_units": 7,
+              "fill_rate_pct": 92.13483146067416
+            },
+            {
+              "day": 26,
+              "demand_units": 89,
+              "fulfilled_units": 82,
+              "lost_units": 7,
+              "fill_rate_pct": 92.13483146067416
+            },
+            {
+              "day": 27,
+              "demand_units": 83,
+              "fulfilled_units": 76,
+              "lost_units": 7,
+              "fill_rate_pct": 91.56626506024097
+            },
+            {
+              "day": 28,
+              "demand_units": 63,
+              "fulfilled_units": 56,
+              "lost_units": 7,
+              "fill_rate_pct": 88.88888888888889
+            },
+            {
+              "day": 29,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 47,
+              "fulfilled_units": 47,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 61,
+              "fulfilled_units": 61,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 64,
+              "fulfilled_units": 64,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 50,
+              "fulfilled_units": 50,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 70,
+              "fulfilled_units": 70,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 52,
+              "fulfilled_units": 52,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 38,
+              "fulfilled_units": 38,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 12,
+              "fulfilled_units": 12,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 45,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 46,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 47,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 48,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 36,
+              "fulfilled_units": 36,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 700,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 700,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 109,
+      "treatment": "mas",
+      "replicate": 1,
+      "wall_time_seconds": 395.812807,
+      "outcomes": {
+        "service": {
+          "demand_units": 519,
+          "fulfilled_units": 487,
+          "lost_units": 32,
+          "fill_rate_pct": 93.83429672447014
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 31,
+          "confirmation_day": 40,
+          "recovery_days_from_disruption": 25,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 21,
+              "fulfilled_units": 21,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 75,
+              "fulfilled_units": 75,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 96,
+              "fulfilled_units": 96,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 96,
+              "fulfilled_units": 96,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 110,
+              "fulfilled_units": 110,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 110,
+              "fulfilled_units": 84,
+              "lost_units": 26,
+              "fill_rate_pct": 76.36363636363636
+            },
+            {
+              "day": 32,
+              "demand_units": 139,
+              "fulfilled_units": 113,
+              "lost_units": 26,
+              "fill_rate_pct": 81.29496402877697
+            },
+            {
+              "day": 33,
+              "demand_units": 136,
+              "fulfilled_units": 104,
+              "lost_units": 32,
+              "fill_rate_pct": 76.47058823529412
+            },
+            {
+              "day": 34,
+              "demand_units": 149,
+              "fulfilled_units": 117,
+              "lost_units": 32,
+              "fill_rate_pct": 78.52348993288591
+            },
+            {
+              "day": 35,
+              "demand_units": 114,
+              "fulfilled_units": 82,
+              "lost_units": 32,
+              "fill_rate_pct": 71.9298245614035
+            },
+            {
+              "day": 36,
+              "demand_units": 79,
+              "fulfilled_units": 73,
+              "lost_units": 6,
+              "fill_rate_pct": 92.40506329113924
+            },
+            {
+              "day": 37,
+              "demand_units": 47,
+              "fulfilled_units": 41,
+              "lost_units": 6,
+              "fill_rate_pct": 87.23404255319149
+            },
+            {
+              "day": 38,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 46,
+              "fulfilled_units": 46,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 30,
+              "fulfilled_units": 30,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 3200,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 3200,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 109,
+      "treatment": "baseline",
+      "replicate": 1,
+      "wall_time_seconds": 3.712446,
+      "outcomes": {
+        "service": {
+          "demand_units": 519,
+          "fulfilled_units": 487,
+          "lost_units": 32,
+          "fill_rate_pct": 93.83429672447014
+        },
+        "recovery": {
+          "status": "recovered",
+          "first_breach_day": 31,
+          "confirmation_day": 40,
+          "recovery_days_from_disruption": 25,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 54,
+              "fulfilled_units": 54,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 21,
+              "fulfilled_units": 21,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 75,
+              "fulfilled_units": 75,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 96,
+              "fulfilled_units": 96,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 96,
+              "fulfilled_units": 96,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 110,
+              "fulfilled_units": 110,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 110,
+              "fulfilled_units": 84,
+              "lost_units": 26,
+              "fill_rate_pct": 76.36363636363636
+            },
+            {
+              "day": 32,
+              "demand_units": 139,
+              "fulfilled_units": 113,
+              "lost_units": 26,
+              "fill_rate_pct": 81.29496402877697
+            },
+            {
+              "day": 33,
+              "demand_units": 136,
+              "fulfilled_units": 104,
+              "lost_units": 32,
+              "fill_rate_pct": 76.47058823529412
+            },
+            {
+              "day": 34,
+              "demand_units": 149,
+              "fulfilled_units": 117,
+              "lost_units": 32,
+              "fill_rate_pct": 78.52348993288591
+            },
+            {
+              "day": 35,
+              "demand_units": 114,
+              "fulfilled_units": 82,
+              "lost_units": 32,
+              "fill_rate_pct": 71.9298245614035
+            },
+            {
+              "day": 36,
+              "demand_units": 79,
+              "fulfilled_units": 73,
+              "lost_units": 6,
+              "fill_rate_pct": 92.40506329113924
+            },
+            {
+              "day": 37,
+              "demand_units": 47,
+              "fulfilled_units": 41,
+              "lost_units": 6,
+              "fill_rate_pct": 87.23404255319149
+            },
+            {
+              "day": 38,
+              "demand_units": 29,
+              "fulfilled_units": 29,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 40,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 37,
+              "fulfilled_units": 37,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 55,
+              "fulfilled_units": 55,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 46,
+              "fulfilled_units": 46,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 30,
+              "fulfilled_units": 30,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 43,
+              "fulfilled_units": 43,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 3200,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 3200,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 100,
+      "treatment": "mas",
+      "replicate": 2,
+      "wall_time_seconds": 90.178643,
+      "outcomes": {
+        "service": {
+          "demand_units": 386,
+          "fulfilled_units": 386,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 44,
+              "fulfilled_units": 44,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 48,
+              "fulfilled_units": 48,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 81,
+              "fulfilled_units": 81,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 81,
+              "fulfilled_units": 81,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 68,
+              "fulfilled_units": 68,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 88,
+              "fulfilled_units": 88,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 89,
+              "fulfilled_units": 89,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 88,
+              "fulfilled_units": 88,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 106,
+              "fulfilled_units": 106,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 126,
+              "fulfilled_units": 126,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 91,
+              "fulfilled_units": 91,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 70,
+              "fulfilled_units": 70,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 38,
+              "fulfilled_units": 38,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 40,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 73,
+              "fulfilled_units": 73,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    },
+    {
+      "seed": 100,
+      "treatment": "mas",
+      "replicate": 3,
+      "wall_time_seconds": 101.827311,
+      "outcomes": {
+        "service": {
+          "demand_units": 386,
+          "fulfilled_units": 386,
+          "lost_units": 0,
+          "fill_rate_pct": 100.0
+        },
+        "recovery": {
+          "status": "no_observed_breach",
+          "first_breach_day": null,
+          "confirmation_day": null,
+          "recovery_days_from_disruption": null,
+          "followup_days": 35,
+          "later_breach_observed": false,
+          "rolling_service": [
+            {
+              "day": 20,
+              "demand_units": 16,
+              "fulfilled_units": 16,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 21,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 22,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 23,
+              "demand_units": 32,
+              "fulfilled_units": 32,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 24,
+              "demand_units": 45,
+              "fulfilled_units": 45,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 25,
+              "demand_units": 44,
+              "fulfilled_units": 44,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 26,
+              "demand_units": 48,
+              "fulfilled_units": 48,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 27,
+              "demand_units": 81,
+              "fulfilled_units": 81,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 28,
+              "demand_units": 81,
+              "fulfilled_units": 81,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 29,
+              "demand_units": 68,
+              "fulfilled_units": 68,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 30,
+              "demand_units": 88,
+              "fulfilled_units": 88,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 31,
+              "demand_units": 89,
+              "fulfilled_units": 89,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 32,
+              "demand_units": 88,
+              "fulfilled_units": 88,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 33,
+              "demand_units": 106,
+              "fulfilled_units": 106,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 34,
+              "demand_units": 126,
+              "fulfilled_units": 126,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 35,
+              "demand_units": 91,
+              "fulfilled_units": 91,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 36,
+              "demand_units": 70,
+              "fulfilled_units": 70,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 37,
+              "demand_units": 38,
+              "fulfilled_units": 38,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 38,
+              "demand_units": 20,
+              "fulfilled_units": 20,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 39,
+              "demand_units": 0,
+              "fulfilled_units": 0,
+              "lost_units": 0,
+              "fill_rate_pct": null
+            },
+            {
+              "day": 40,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 41,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 42,
+              "demand_units": 17,
+              "fulfilled_units": 17,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 43,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 44,
+              "demand_units": 34,
+              "fulfilled_units": 34,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 45,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 46,
+              "demand_units": 58,
+              "fulfilled_units": 58,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 47,
+              "demand_units": 73,
+              "fulfilled_units": 73,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 48,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 49,
+              "demand_units": 56,
+              "fulfilled_units": 56,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            },
+            {
+              "day": 50,
+              "demand_units": 15,
+              "fulfilled_units": 15,
+              "lost_units": 0,
+              "fill_rate_pct": 100.0
+            }
+          ]
+        },
+        "partial_cost": {
+          "lost_sales_proxy_usd": 0,
+          "expedited_departures": 0,
+          "expedited_freight_proxy_usd": 0,
+          "partial_cost_proxy_usd": 0,
+          "scope": "Assumed USD: lost units times configured unit cost, plus a charge per actual expedited departure. Excludes normal transport, purchases, holding, repairs, LLM/API cost and undefined SLA penalties. Not total economic impact."
+        },
+        "bullwhip_ratio": null,
+        "bullwhip_status": "not_measurable_without_upstream_order_series"
+      }
+    }
+  ],
+  "interpretation": "Positive fill-rate differences favor MAS; negative lost-unit/cost/recovery differences favor MAS. Recovery differences use only pairs where both recovered: report censoring and possible selection bias. SD/range describe sample variation, not confidence intervals. No hypothesis test, causal attribution to RAG, total-cost claim or automatic reasoning score."
+}

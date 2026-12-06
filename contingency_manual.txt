@@ -1,0 +1,5 @@
+PROCUREMENT POLICY: In the event of a factory halt or total breakdown, do not completely cancel raw material orders. The Procurement Agent must reduce the supply cadence to maintain a minimum safety buffer of 2 days of inventory ready for the restart moment, without exceeding 20% of the warehouse capacity.
+
+LOGISTICS POLICY: Emergency trucks are strictly prohibited if the factory finished goods inventory is at zero. You cannot ship phantom inventory.
+
+INVENTORY RESILIENCE POLICY: If the factory experiences recurrent starvation (micro-halts due to lack of raw materials), the baseline safety stock threshold (s) must be increased to absorb supply chain volatility.

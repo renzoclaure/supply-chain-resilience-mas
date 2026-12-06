@@ -1,0 +1,50 @@
+[
+    {
+        "timestamp_day": 15,
+        "alert_type": "PRODUCTION_HALT",
+        "severity_level": "CRITICAL",
+        "event_detail": "DISRUPTION: Factory Failure",
+        "impact_units": 0,
+        "supply_chain_state": {
+            "available_raw_material": 0,
+            "factory_finished_goods": 87,
+            "dc_finished_goods": 36
+        }
+    },
+    {
+        "timestamp_day": 30.35,
+        "alert_type": "DC_STOCKOUT",
+        "severity_level": "HIGH",
+        "event_detail": "STOCKOUT",
+        "impact_units": 8,
+        "supply_chain_state": {
+            "available_raw_material": 0,
+            "factory_finished_goods": 15,
+            "dc_finished_goods": 0
+        }
+    },
+    {
+        "timestamp_day": 30.5,
+        "alert_type": "DC_STOCKOUT",
+        "severity_level": "HIGH",
+        "event_detail": "STOCKOUT",
+        "impact_units": 18,
+        "supply_chain_state": {
+            "available_raw_material": 0,
+            "factory_finished_goods": 15,
+            "dc_finished_goods": 0
+        }
+    },
+    {
+        "timestamp_day": 32.46,
+        "alert_type": "DC_STOCKOUT",
+        "severity_level": "HIGH",
+        "event_detail": "STOCKOUT",
+        "impact_units": 6,
+        "supply_chain_state": {
+            "available_raw_material": 0,
+            "factory_finished_goods": 45,
+            "dc_finished_goods": 0
+        }
+    }
+]
